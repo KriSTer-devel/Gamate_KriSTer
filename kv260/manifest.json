@@ -1,0 +1,10 @@
+{
+  "core_id": "gamate",
+  "name": "Bit Corp Gamate",
+  "category": "Console",
+  "repo": "KriSTer-devel/Gamate_KriSTer",
+  "upstream_repo": "https://github.com/MiSTer-devel/Gamate_MiSTer",
+  "upstream_commit": "8966eaa296e4",
+  "status": "PORTED + VERILATOR SV-LINT PASS (pending morning Vivado .bit.bin & KV260 HDMI test)",
+  "notes": "Fixed p0_sdram.sv forward-ref MODE_*/mode/reset declarations & ADC_BUS inout."
+}
